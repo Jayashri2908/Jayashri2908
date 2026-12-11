@@ -7,15 +7,13 @@
 </div>
 
 <p align="center">
-  <a href="#work"><kbd>selected work</kbd></a>&nbsp;
-  <a href="#experience"><kbd>experience</kbd></a>&nbsp;
-  <a href="#stack"><kbd>stack</kbd></a>&nbsp;
-  <a href="#timeline"><kbd>timeline</kbd></a>&nbsp;
-  <a href="#credentials"><kbd>credentials</kbd></a>&nbsp;
-  <a href="#reach"><kbd>reach</kbd></a>
+  <a href="#-selected-work"><kbd>selected work</kbd></a>&nbsp;
+  <a href="#-experience"><kbd>experience</kbd></a>&nbsp;
+  <a href="#-stack"><kbd>stack</kbd></a>&nbsp;
+  <a href="#-timeline"><kbd>timeline</kbd></a>&nbsp;
+  <a href="#-credentials"><kbd>credentials</kbd></a>&nbsp;
+  <a href="#-reach"><kbd>reach</kbd></a>
 </p>
-
-<a name="profile"></a>
 
 ## ▸ profile
 
@@ -26,8 +24,6 @@ Currently **ML & Full-Stack Intern at Wilo Mather and Platt**, where I built a p
 `10K+` users on a platform I built · `0.99 mm` model error · `300+` problems solved
 
 I care about the unglamorous parts that turn a demo into a product: validation, latency budgets, offline installs, and interfaces a non-engineer can pick up without a manual.
-
-<a name="work"></a>
 
 ## ▸ selected work
 
@@ -86,8 +82,6 @@ A model estimating baldness probability from genetic markers, lifestyle, and phy
 
 </details>
 
-<a name="experience"></a>
-
 ## ▸ experience
 
 **ML & Full-Stack Intern** — Wilo Mather and Platt, Pune · *Jan 2026 – Present*
@@ -102,8 +96,6 @@ Built a pump-sizing platform that predicts impeller trim diameter, then shipped 
 - Packaged as a Windows desktop app (Electron + NSIS installer) with GPU/CPU detection and zero-egress local inference
 - KD-Tree analog search returning nearest historical cases in **under 10 ms**, served CPU-only
 
-<a name="stack"></a>
-
 ## ▸ stack
 
 |  |  |
@@ -114,15 +106,11 @@ Built a pump-sizing platform that predicts impeller trim diameter, then shipped 
 | `data` | PostgreSQL · Firestore · SQLite · ChromaDB · Redis · Power BI |
 | `infra` | Docker · WebSockets · SSE · n8n · Git · Linux/Unix · REST APIs · Electron |
 
-<a name="timeline"></a>
-
 ## ▸ timeline
 
 <div align="center">
   <img src="./assets/timeline.svg" width="880" alt="Timeline from 2023 B.Tech start through 2027 graduation, with publication, copyright, community, internship and hackathon milestones" />
 </div>
-
-<a name="credentials"></a>
 
 ## ▸ credentials
 
@@ -138,8 +126,6 @@ Built a pump-sizing platform that predicts impeller trim diameter, then shipped 
 <div align="center">
   <img src="./assets/terminal-now.svg" width="880" alt="Currently: building the ML pump-sizing platform at Wilo, learning RAG pipelines and agent tooling, shipping SCDO" />
 </div>
-
-<a name="reach"></a>
 
 ## ▸ reach
 
