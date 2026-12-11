@@ -4,28 +4,56 @@
       <rect x="0.5" y="0.5" width="879" height="351" rx="14"/>
     </clipPath>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7EE787" stop-opacity="0.085"/>
+      <stop offset="0" stop-color="#7EE787" stop-opacity="0.10"/>
       <stop offset="1" stop-color="#7EE787" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora" cx="0.3" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#7EE787" stop-opacity="0.07"/>
+      <stop offset="0.4" stop-color="#58A6FF" stop-opacity="0.05"/>
+      <stop offset="0.7" stop-color="#A371F7" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="stripe" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#7EE787" stop-opacity="0.85"/>
       <stop offset="0.55" stop-color="#7EE787" stop-opacity="0.15"/>
       <stop offset="1" stop-color="#7EE787" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="shimmerLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7EE787" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7EE787" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#7EE787" stop-opacity="0"/>
+    </linearGradient>
     <style>
       .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
       @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
       .cursor{animation:blink 1.1s steps(1,end) infinite}
-      @media (prefers-reduced-motion:reduce){.cursor{animation:none;opacity:1}}
+      @keyframes auroraMove{0%{transform:translate(0,0)}50%{transform:translate(60px,30px)}100%{transform:translate(0,0)}}
+      .aurora-drift{animation:auroraMove 20s ease-in-out infinite}
+      @keyframes nodePulse{0%,100%{opacity:.22}50%{opacity:.55}}
+      .np{animation:nodePulse 3s ease-in-out infinite}
+      .np2{animation-delay:0.5s}
+      .np3{animation-delay:1s}
+      .np4{animation-delay:1.5s}
+      .np5{animation-delay:2s}
+      .np6{animation-delay:2.5s}
+      @keyframes shimmerSlide{0%{opacity:0;transform:translateX(-200px)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateX(816px)}}
+      .shimmer{animation:shimmerSlide 8s ease-in-out infinite}
+      @keyframes edgeDash{to{stroke-dashoffset:-40}}
+      .edge-flow{stroke-dasharray:6 34;animation:edgeDash 4s linear infinite}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}.cursor{opacity:1!important}.np,.np2,.np3,.np4,.np5,.np6{opacity:.35!important}.aurora-drift{transform:none!important}.shimmer{display:none!important}}
     </style>
   </defs>
 
   <g clip-path="url(#panel)">
     <rect x="0.5" y="0.5" width="879" height="351" fill="#0D1117"/>
+    <g class="aurora-drift">
+      <ellipse cx="300" cy="120" rx="420" ry="200" fill="url(#aurora)"/>
+    </g>
     <ellipse cx="240" cy="150" rx="330" ry="160" fill="url(#glow)"/>
 
     <!-- accent edge -->
     <rect x="0.5" y="41" width="3" height="311" fill="url(#stripe)"/>
+    <line x1="3" y1="41" x2="3" y2="352" stroke="#7EE787" stroke-width="1" fill="none" class="edge-flow" stroke-opacity="0.3"/>
 
     <!-- title bar -->
     <circle cx="26" cy="21" r="6" fill="#FF5F57"/>
@@ -34,7 +62,7 @@
     <text class="mono" x="440" y="25" text-anchor="middle" font-size="12" letter-spacing="0.8" fill="#6E7A6E">jayashri@github: ~</text>
     <line x1="0.5" y1="41" x2="879.5" y2="41" stroke="#1F2A20"/>
 
-    <!-- faint constellation: systems / ML texture across the right half -->
+    <!-- constellation -->
     <g stroke="#7EE787" stroke-opacity="0.10" stroke-width="1">
       <line x1="612" y1="88"  x2="676" y2="62"/>
       <line x1="676" y1="62"  x2="742" y2="96"/>
@@ -50,19 +78,19 @@
       <line x1="742" y1="258" x2="770" y2="178"/>
       <line x1="690" y1="306" x2="818" y2="280"/>
     </g>
-    <g fill="#7EE787" fill-opacity="0.22">
-      <circle cx="612" cy="88"  r="2"/>
-      <circle cx="676" cy="62"  r="2.5"/>
-      <circle cx="742" cy="96"  r="2"/>
-      <circle cx="806" cy="70"  r="2.5"/>
-      <circle cx="852" cy="122" r="2"/>
-      <circle cx="700" cy="150" r="3"/>
-      <circle cx="770" cy="178" r="2"/>
-      <circle cx="836" cy="196" r="2.5"/>
-      <circle cx="660" cy="224" r="2"/>
-      <circle cx="742" cy="258" r="2.5"/>
-      <circle cx="818" cy="280" r="2"/>
-      <circle cx="690" cy="306" r="2"/>
+    <g fill="#7EE787">
+      <circle class="np" cx="612" cy="88"  r="2"/>
+      <circle class="np np2" cx="676" cy="62"  r="2.5"/>
+      <circle class="np np3" cx="742" cy="96"  r="2"/>
+      <circle class="np np4" cx="806" cy="70"  r="2.5"/>
+      <circle class="np np5" cx="852" cy="122" r="2"/>
+      <circle class="np np6" cx="700" cy="150" r="3"/>
+      <circle class="np np2" cx="770" cy="178" r="2"/>
+      <circle class="np np3" cx="836" cy="196" r="2.5"/>
+      <circle class="np np4" cx="660" cy="224" r="2"/>
+      <circle class="np np5" cx="742" cy="258" r="2.5"/>
+      <circle class="np np6" cx="818" cy="280" r="2"/>
+      <circle class="np np2" cx="690" cy="306" r="2"/>
     </g>
 
     <!-- whoami -->
@@ -93,7 +121,9 @@
       <tspan>2027</tspan>
     </text>
 
+    <!-- shimmer accent line -->
     <line x1="32" y1="216" x2="848" y2="216" stroke="#1A231C"/>
+    <rect class="shimmer" x="0" y="215" width="200" height="2" rx="1" fill="url(#shimmerLine)"/>
 
     <!-- ls -->
     <text class="mono" y="250" font-size="14">

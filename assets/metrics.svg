@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 132" width="880" height="132" role="img" aria-label="Key metrics: 10K+ users on a platform I built, 0.99 mm impeller-trim MAE, under 10 ms KD-tree analog search, 300+ problems solved">
+  <defs>
+    <clipPath id="mclip"><rect x="0.5" y="0.5" width="879" height="131" rx="12"/></clipPath>
+    <linearGradient id="mGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EE787" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#7EE787" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mShimmerG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7EE787" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7EE787" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#7EE787" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mShimmerB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#58A6FF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+      .lbl{font-size:11px;letter-spacing:1.4px;fill:#6E7A6E}
+      @keyframes flowDash{to{stroke-dashoffset:-28}}
+      .edge-flow{stroke-dasharray:4 22;animation:flowDash 1.4s linear infinite}
+      @keyframes shimmerA{0%{transform:translateX(-170px);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(170px);opacity:0}}
+      .shimA{animation:shimmerA 5s ease-in-out infinite}
+      .shimB{animation:shimmerA 5s ease-in-out infinite;animation-delay:1.25s}
+      .shimC{animation:shimmerA 5s ease-in-out infinite;animation-delay:2.5s}
+      .shimD{animation:shimmerA 5s ease-in-out infinite;animation-delay:3.75s}
+      @media (prefers-reduced-motion:reduce){.edge-flow,.shimA,.shimB,.shimC,.shimD{animation:none!important;opacity:0!important}}
+    </style>
+  </defs>
+  <g clip-path="url(#mclip)">
+    <rect x="0.5" y="0.5" width="879" height="131" fill="#0D1117"/>
+
+    <!-- Card 1: 10K+ (green) -->
+    <rect x="0" y="0" width="219" height="131" fill="url(#mGreen)"/>
+    <rect class="shimA" x="6" y="0" width="207" height="2" rx="1" fill="url(#mShimmerG)"/>
+    <line x1="0.5" y1="0.5" x2="218.5" y2="0.5" stroke="#7EE787" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="6" y1="2" x2="212" y2="2" stroke="#7EE787" stroke-opacity="0.55" stroke-width="1.5" class="edge-flow"/>
+    <text class="mono" x="109.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#7EE787">10K+</text>
+    <text class="mono" x="109.5" y="82" text-anchor="middle" font-size="11px" letter-spacing="1px" fill="#6E7A6E">USERS ON A PLATFORM I BUILT</text>
+
+    <!-- divider -->
+    <line x1="219.5" y1="12" x2="219.5" y2="119" stroke="#1F2A20"/>
+
+    <!-- Card 2: 0.99 mm (blue) -->
+    <rect x="220" y="0" width="219" height="131" fill="url(#mBlue)"/>
+    <rect class="shimB" x="226" y="0" width="207" height="2" rx="1" fill="url(#mShimmerB)"/>
+    <line x1="220.5" y1="0.5" x2="439.5" y2="0.5" stroke="#58A6FF" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="226" y1="2" x2="432" y2="2" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.5" class="edge-flow"/>
+    <text class="mono" x="329.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#58A6FF">0.99 mm</text>
+    <text class="mono" x="329.5" y="82" text-anchor="middle" font-size="11px" letter-spacing="1.4px" fill="#6E7A6E">IMPELLER-TRIM MAE</text>
+
+    <!-- divider -->
+    <line x1="439.5" y1="12" x2="439.5" y2="119" stroke="#1F2A20"/>
+
+    <!-- Card 3: <10 ms (green) -->
+    <rect x="440" y="0" width="219" height="131" fill="url(#mGreen)"/>
+    <rect class="shimC" x="446" y="0" width="207" height="2" rx="1" fill="url(#mShimmerG)"/>
+    <line x1="440.5" y1="0.5" x2="659.5" y2="0.5" stroke="#7EE787" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="446" y1="2" x2="632" y2="2" stroke="#7EE787" stroke-opacity="0.55" stroke-width="1.5" class="edge-flow"/>
+    <text class="mono" x="549.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#7EE787">&lt;10 ms</text>
+    <text class="mono" x="549.5" y="82" text-anchor="middle" font-size="11px" letter-spacing="1.4px" fill="#6E7A6E">KD-TREE ANALOG SEARCH</text>
+
+    <!-- divider -->
+    <line x1="659.5" y1="12" x2="659.5" y2="119" stroke="#1F2A20"/>
+
+    <!-- Card 4: 300+ (blue) -->
+    <rect x="660" y="0" width="219" height="131" fill="url(#mBlue)"/>
+    <rect class="shimD" x="666" y="0" width="207" height="2" rx="1" fill="url(#mShimmerB)"/>
+    <line x1="660.5" y1="0.5" x2="879.5" y2="0.5" stroke="#58A6FF" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="666" y1="2" x2="872" y2="2" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.5" class="edge-flow"/>
+    <text class="mono" x="769.5" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#58A6FF">300+</text>
+    <text class="mono" x="769.5" y="82" text-anchor="middle" font-size="11px" letter-spacing="1.4px" fill="#6E7A6E">PROBLEMS SOLVED</text>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="131" rx="12" fill="none" stroke="#1F2A20"/>
+</svg>

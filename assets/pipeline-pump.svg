@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" role="img" aria-label="Pump-sizing platform pipeline: spec inputs, physics-informed feature engineering, TabM and XGBoost ensemble, trim diameter prediction at 0.99 mm MAE, KD-tree analog search under 10 ms, FastAPI backend, React dashboard, Electron desktop packaging">
+  <defs>
+    <marker id="aG" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#7EE787"/></marker>
+    <marker id="aB" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#58A6FF"/></marker>
+    <marker id="aP" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#A371F7"/></marker>
+    <marker id="aO" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#F0883E"/></marker>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+      .st{font-size:12px;fill:#C9D1C9}
+      .ss{font-size:10.5px;fill:#9DA7B3}
+      .tag{font-size:9px;letter-spacing:0.8px}
+      @keyframes dashFlow{to{stroke-dashoffset:-20}}
+      .flow{stroke-dasharray:6 6;animation:dashFlow 1.2s linear infinite}
+      @keyframes predPulse{0%,100%{stroke-opacity:0.6;filter:drop-shadow(0 0 0px #7EE787)}50%{stroke-opacity:1;filter:drop-shadow(0 0 6px #7EE787)}}
+      .pred-glow{animation:predPulse 2.5s ease-in-out infinite}
+      @media (prefers-reduced-motion:reduce){.flow{animation:none!important}.pred-glow{animation:none!important;stroke-opacity:1;filter:none}}
+    </style>
+  </defs>
+
+  <rect width="880" height="430" rx="12" fill="#0D1117" stroke="#1F2A20" stroke-width="1"/>
+  <text class="mono" x="440" y="30" text-anchor="middle" font-size="13px" letter-spacing="1.5px" fill="#C9D1C9">PUMP-SIZING PLATFORM — IMPELLER TRIM PREDICTION</text>
+  <line x1="32" y1="44" x2="848" y2="44" stroke="#1A231C"/>
+  <text class="mono ss" x="440" y="62" text-anchor="middle">ML &amp; Full-Stack Intern @ Wilo Mather and Platt</text>
+
+  <!-- ===== ROW 1: input → features → ensemble branch ===== -->
+
+  <!-- Spec inputs -->
+  <rect x="40" y="90" width="130" height="56" rx="8" fill="#0D1117" stroke="#58A6FF" stroke-width="1"/>
+  <text class="mono st" x="105" y="114" text-anchor="middle" fill="#58A6FF">Spec inputs</text>
+  <text class="mono ss" x="105" y="132" text-anchor="middle">pump parameters</text>
+
+  <line class="flow" x1="170" y1="118" x2="179" y2="118" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aG)"/>
+
+  <!-- Feature engineering -->
+  <rect x="186" y="90" width="160" height="56" rx="8" fill="#0D1117" stroke="#7EE787" stroke-width="1"/>
+  <text class="mono st" x="266" y="108" text-anchor="middle" fill="#7EE787">Feature engineering</text>
+  <text class="mono ss" x="266" y="124" text-anchor="middle">physics-informed</text>
+  <text class="mono ss" x="266" y="138" text-anchor="middle">affinity-law residuals</text>
+
+  <!-- branch arrows from feature eng to ensemble models -->
+  <line class="flow" x1="346" y1="104" x2="383" y2="92" stroke="#A371F7" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aP)"/>
+  <line class="flow" x1="346" y1="132" x2="383" y2="144" stroke="#A371F7" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aP)"/>
+
+  <!-- Ensemble: TabM + XGBoost (stacked) -->
+  <rect x="390" y="76" width="120" height="32" rx="6" fill="#0D1117" stroke="#A371F7" stroke-width="0.8"/>
+  <text class="mono st" x="450" y="97" text-anchor="middle" fill="#A371F7">TabM</text>
+
+  <rect x="390" y="128" width="120" height="32" rx="6" fill="#0D1117" stroke="#A371F7" stroke-width="0.8"/>
+  <text class="mono st" x="450" y="149" text-anchor="middle" fill="#A371F7">XGBoost</text>
+
+  <!-- merge arrows to prediction -->
+  <line class="flow" x1="510" y1="92" x2="547" y2="118" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aG)"/>
+  <line class="flow" x1="510" y1="144" x2="547" y2="118" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aG)"/>
+
+  <!-- Trim diameter prediction (pulsing) -->
+  <rect class="pred-glow" x="554" y="90" width="140" height="56" rx="8" fill="#0D1117" stroke="#7EE787" stroke-width="1.5"/>
+  <text class="mono st" x="624" y="114" text-anchor="middle" fill="#7EE787">Trim prediction</text>
+  <text class="mono ss" x="624" y="132" text-anchor="middle">0.99 mm MAE</text>
+
+  <line class="flow" x1="694" y1="118" x2="703" y2="118" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aG)"/>
+
+  <!-- KD-tree -->
+  <rect x="710" y="90" width="130" height="56" rx="8" fill="#0D1117" stroke="#7EE787" stroke-width="1"/>
+  <text class="mono st" x="775" y="108" text-anchor="middle" fill="#7EE787">KD-tree</text>
+  <text class="mono ss" x="775" y="124" text-anchor="middle">&lt;10 ms · CPU-only</text>
+  <text class="mono ss" x="775" y="138" text-anchor="middle">analog search</text>
+
+  <!-- ===== ROW 2: FastAPI → React → Electron ===== -->
+
+  <!-- arrow from KD-tree down to FastAPI (elbow at y=216) -->
+  <line class="flow" x1="775" y1="146" x2="775" y2="216" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85"/>
+  <line class="flow" x1="775" y1="216" x2="140" y2="216" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85"/>
+  <line class="flow" x1="140" y1="216" x2="140" y2="223" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aG)"/>
+  <text class="mono ss" x="150" y="212" font-size="9px" fill="#9DA7B3">pipeline</text>
+
+  <!-- FastAPI -->
+  <rect x="40" y="230" width="200" height="64" rx="8" fill="#0D1117" stroke="#7EE787" stroke-width="1"/>
+  <text class="mono st" x="140" y="254" text-anchor="middle" fill="#7EE787">FastAPI</text>
+  <text class="mono ss" x="140" y="270" text-anchor="middle">12 endpoints · Pydantic v2</text>
+  <text class="mono ss" x="140" y="284" text-anchor="middle">API-key auth</text>
+
+  <line class="flow" x1="240" y1="262" x2="273" y2="262" stroke="#58A6FF" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aB)"/>
+
+  <!-- React dashboard -->
+  <rect x="280" y="230" width="200" height="64" rx="8" fill="#0D1117" stroke="#58A6FF" stroke-width="1"/>
+  <text class="mono st" x="380" y="254" text-anchor="middle" fill="#58A6FF">React 19 dashboard</text>
+  <text class="mono ss" x="380" y="270" text-anchor="middle">ApexCharts · SSE</text>
+  <text class="mono ss" x="380" y="284" text-anchor="middle">TypeScript</text>
+
+  <line class="flow" x1="480" y1="262" x2="513" y2="262" stroke="#F0883E" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#aO)"/>
+
+  <!-- Electron desktop -->
+  <rect x="520" y="230" width="220" height="64" rx="8" fill="#0D1117" stroke="#F0883E" stroke-width="1"/>
+  <text class="mono st" x="630" y="250" text-anchor="middle" fill="#F0883E">Electron + NSIS</text>
+  <text class="mono ss" x="630" y="266" text-anchor="middle">desktop packaging</text>
+  <text class="mono ss" x="630" y="280" text-anchor="middle">GPU/CPU detection</text>
+  <text class="mono ss" x="630" y="290" text-anchor="middle">zero-egress inference</text>
+
+  <!-- ===== bottom bar ===== -->
+  <rect x="32" y="330" width="816" height="46" rx="6" fill="#0D1117" stroke="#1F2A20" stroke-width="0.5"/>
+  <text class="mono" x="440" y="358" text-anchor="middle" font-size="12px" fill="#9DA7B3">
+    <tspan fill="#7EE787">0.99 mm MAE</tspan>
+    <tspan fill="#3D4A40">  ·  </tspan>
+    <tspan fill="#58A6FF">&lt;10 ms KD-tree</tspan>
+    <tspan fill="#3D4A40">  ·  </tspan>
+    <tspan fill="#F0883E">Electron + NSIS</tspan>
+    <tspan fill="#3D4A40">  ·  </tspan>
+    <tspan fill="#C9D1C9">zero-egress inference</tspan>
+  </text>
+</svg>

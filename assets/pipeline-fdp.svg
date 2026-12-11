@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-label="FDP platform architecture: React client, Node API gateway, nine microservices, Flask worker, Firestore, Google Drive API, 14 microservices serving 10K+ users">
+  <defs>
+    <marker id="arrG" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#7EE787"/></marker>
+    <marker id="arrB" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#58A6FF"/></marker>
+    <marker id="arrP" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#A371F7"/></marker>
+    <marker id="arrO" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#F0883E"/></marker>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+      .title{font-size:13px;letter-spacing:1.6px;fill:#C9D1C9}
+      .node-label{font-size:11px;fill:#C9D1C9}
+      .node-sub{font-size:10.5px;fill:#9DA7B3}
+      .stat{font-size:12px;fill:#9DA7B3}
+      @keyframes dashFlow{to{stroke-dashoffset:-30}}
+      .flow{stroke-dasharray:6 6;animation:dashFlow 2s linear infinite}
+      .flow-slow{stroke-dasharray:6 6;animation:dashFlow 3s linear infinite}
+      @keyframes nodePulse{0%,100%{opacity:0.7}50%{opacity:1}}
+      .pulse{animation:nodePulse 3s ease-in-out infinite}
+      @media (prefers-reduced-motion:reduce){.flow,.flow-slow{animation:none!important;stroke-dasharray:6 6}.pulse{animation:none!important;opacity:1}}
+    </style>
+  </defs>
+
+  <!-- bg -->
+  <rect width="880" height="440" rx="12" fill="#0D1117" stroke="#1F2A20" stroke-width="1"/>
+
+  <!-- header -->
+  <text class="mono title" x="440" y="32" text-anchor="middle">FACULTY DEVELOPMENT PROGRAM PLATFORM — 14 microservices</text>
+  <line x1="32" y1="46" x2="848" y2="46" stroke="#1A231C" stroke-width="1"/>
+
+  <!-- Client box -->
+  <rect x="32" y="140" width="128" height="80" rx="8" fill="#0D1117" stroke="#58A6FF" stroke-width="1.2"/>
+  <text class="mono node-label" x="96" y="170" text-anchor="middle" fill="#58A6FF">Client</text>
+  <text class="mono node-sub" x="96" y="188" text-anchor="middle">React 19 + TS</text>
+
+  <!-- API Gateway box -->
+  <rect x="216" y="140" width="128" height="80" rx="8" fill="#0D1117" stroke="#7EE787" stroke-width="1.2"/>
+  <text class="mono node-label" x="280" y="170" text-anchor="middle" fill="#7EE787">API Gateway</text>
+  <text class="mono node-sub" x="280" y="188" text-anchor="middle">Node/Express</text>
+
+  <!-- arrow: client → gateway -->
+  <line class="flow" x1="160" y1="180" x2="209" y2="180" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#arrG)"/>
+
+  <!-- Services cluster label -->
+  <text class="mono" x="540" y="80" text-anchor="middle" font-size="10px" letter-spacing="1.2px" fill="#9DA7B3">MICROSERVICES CLUSTER</text>
+
+  <!-- Services cluster border -->
+  <rect x="380" y="92" width="320" height="210" rx="10" fill="#0D1117" stroke="#1F2A20" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- arrow: gateway → cluster -->
+  <line class="flow" x1="344" y1="180" x2="373" y2="180" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#arrG)"/>
+
+  <!-- Service nodes: 3 cols × 3 rows inside cluster -->
+  <!-- Row 1 -->
+  <rect class="pulse" x="392" y="100" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="440" y="123" text-anchor="middle" font-size="10px">Auth &amp; RBAC</text>
+
+  <rect class="pulse" x="492" y="100" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="540" y="123" text-anchor="middle" font-size="10px">Programs</text>
+
+  <rect class="pulse" x="592" y="100" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="640" y="123" text-anchor="middle" font-size="10px">Registrations</text>
+
+  <!-- Row 2 -->
+  <rect class="pulse" x="392" y="152" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="440" y="175" text-anchor="middle" font-size="10px">Attendance</text>
+
+  <rect class="pulse" x="492" y="152" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="540" y="175" text-anchor="middle" font-size="10px">Certificates</text>
+
+  <rect class="pulse" x="592" y="152" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="640" y="175" text-anchor="middle" font-size="10px">Reports</text>
+
+  <!-- Row 3 -->
+  <rect class="pulse" x="392" y="204" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="440" y="227" text-anchor="middle" font-size="10px">Analytics</text>
+
+  <rect class="pulse" x="492" y="204" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="540" y="227" text-anchor="middle" font-size="10px">Notifications</text>
+
+  <rect class="pulse" x="592" y="204" width="96" height="38" rx="6" fill="#0D1117" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.6"/>
+  <text class="mono node-label" x="640" y="227" text-anchor="middle" font-size="10px">Audit</text>
+
+  <!-- Flask worker -->
+  <rect x="744" y="140" width="104" height="80" rx="8" fill="#0D1117" stroke="#A371F7" stroke-width="1.2"/>
+  <text class="mono node-label" x="796" y="170" text-anchor="middle" fill="#A371F7">Flask</text>
+  <text class="mono node-sub" x="796" y="188" text-anchor="middle">worker</text>
+
+  <!-- arrow: cluster → flask -->
+  <line class="flow" x1="700" y1="180" x2="737" y2="180" stroke="#A371F7" stroke-width="1.4" stroke-opacity="0.85" marker-end="url(#arrP)"/>
+
+  <!-- Data layer: Firestore -->
+  <rect x="392" y="320" width="200" height="64" rx="8" fill="#0D1117" stroke="#7EE787" stroke-width="1.2"/>
+  <text class="mono node-label" x="492" y="348" text-anchor="middle" fill="#7EE787">Firestore</text>
+  <text class="mono node-sub" x="492" y="366" text-anchor="middle">real-time sync</text>
+
+  <!-- Data layer: Google Drive API -->
+  <rect x="608" y="320" width="200" height="64" rx="8" fill="#0D1117" stroke="#F0883E" stroke-width="1.2"/>
+  <text class="mono node-label" x="708" y="348" text-anchor="middle" fill="#F0883E">Google Drive API</text>
+  <text class="mono node-sub" x="708" y="366" text-anchor="middle">batch certificates</text>
+
+  <!-- arrow: cluster → firestore (straight down into Firestore top edge) -->
+  <line class="flow-slow" x1="492" y1="302" x2="492" y2="313" stroke="#7EE787" stroke-width="1.4" stroke-opacity="0.8" marker-end="url(#arrG)"/>
+
+  <!-- arrow: cluster → drive (straight down into Drive top edge) -->
+  <line class="flow-slow" x1="708" y1="302" x2="708" y2="313" stroke="#F0883E" stroke-width="1.4" stroke-opacity="0.8" marker-end="url(#arrO)"/>
+
+  <!-- arrow: flask → drive (down from Flask bottom, right then down into Drive right edge) -->
+  <line class="flow-slow" x1="796" y1="220" x2="820" y2="220" stroke="#F0883E" stroke-width="1.4" stroke-opacity="0.75"/>
+  <line class="flow-slow" x1="820" y1="220" x2="820" y2="352" stroke="#F0883E" stroke-width="1.4" stroke-opacity="0.75"/>
+  <line class="flow-slow" x1="820" y1="352" x2="815" y2="352" stroke="#F0883E" stroke-width="1.4" stroke-opacity="0.75" marker-end="url(#arrO)"/>
+
+  <!-- Stats bar -->
+  <rect x="32" y="410" width="816" height="22" rx="6" fill="#0D1117" stroke="#1F2A20" stroke-width="0.5"/>
+  <text class="mono stat" x="440" y="426" text-anchor="middle">
+    <tspan fill="#7EE787">10K+ users</tspan>
+    <tspan fill="#3D4A40">  ·  </tspan>
+    <tspan fill="#58A6FF">40+ events</tspan>
+    <tspan fill="#3D4A40">  ·  </tspan>
+    <tspan fill="#7EE787">99.9% availability</tspan>
+  </text>
+</svg>
